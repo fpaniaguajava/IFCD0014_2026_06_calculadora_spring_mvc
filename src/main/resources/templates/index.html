@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Suma</title>
+    <link rel="stylesheet" th:href="@{/css/styles.css}" href="styles.css">
+</head>
+<body>
+
+<div class="calculator-container">
+    <h2>Calculadora Simple</h2>
+
+    <form th:action="@{/calcular}" method="post">
+
+        <div class="form-group">
+            <label for="sumando1">Primer Sumando:</label>
+            <input type="number"
+                   id="sumando1"
+                   name="sumando1"
+                   th:value="${sumando1}"
+                   placeholder="Ej. 5"
+                   required>
+        </div>
+
+        <div class="form-group">
+            <label for="sumando2">Segundo Sumando:</label>
+            <input type="number"
+                   id="sumando2"
+                   name="sumando2"
+                   th:value="${sumando2}"
+                   placeholder="Ej. 7"
+                   required>
+        </div>
+
+        <button type="submit" class="btn-submit">Calcular</button>
+    </form>
+
+    <div th:if="${resultado != null}" class="result-box">
+        <h3>Resultado:</h3>
+        <p th:text="${sumando1} + ' + ' + ${sumando2} + ' = ' + ${resultado}">0 + 0 = 0</p>
+    </div>
+</div>
+
+</body>
+</html>

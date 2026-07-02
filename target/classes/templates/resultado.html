@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resultado de la Suma</title>
+    <link rel="stylesheet" th:href="@{/css/styles.css}" href="styles.css">
+</head>
+<body>
+
+<div class="calculator-container">
+    <h2>Resultado del Cálculo</h2>
+
+    <div class="result-box" style="margin-top: 0; margin-bottom: 25px;">
+        <h3>Operación Realizada:</h3>
+        <p th:text="${sumando1} + ' + ' + ${sumando2} + ' = ' + ${resultado}">0.0 + 0.0 = 0.0</p>
+    </div>
+
+    <a th:href="@{/}" class="btn-submit" style="display: block; text-align: center; text-decoration: none;">
+        Volver a la Calculadora
+    </a>
+</div>
+
+</body>
+</html>
