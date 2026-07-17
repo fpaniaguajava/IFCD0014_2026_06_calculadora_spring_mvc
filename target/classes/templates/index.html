@@ -18,7 +18,6 @@
             <input type="number"
                    id="sumando1"
                    name="sumando1"
-                   th:value="${sumando1}"
                    placeholder="Ej. 5"
                    required>
         </div>
@@ -28,18 +27,12 @@
             <input type="number"
                    id="sumando2"
                    name="sumando2"
-                   th:value="${sumando2}"
                    placeholder="Ej. 7"
                    required>
         </div>
 
         <button type="submit" class="btn-submit">Calcular</button>
     </form>
-
-    <div th:if="${resultado != null}" class="result-box">
-        <h3>Resultado:</h3>
-        <p th:text="${sumando1} + ' + ' + ${sumando2} + ' = ' + ${resultado}">0 + 0 = 0</p>
-    </div>
 </div>
 
 </body>
